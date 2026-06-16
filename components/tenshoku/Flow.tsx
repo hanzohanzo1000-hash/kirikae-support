@@ -27,7 +27,7 @@ export default function Flow() {
       <div className="mx-auto max-w-3xl">
         <div className="mb-8">
           <SectionImage
-            src="/tenshoku/flow.svg"
+            src="/tenshoku/flow.png"
             alt="LINE相談から無料面談までの流れ"
           />
         </div>

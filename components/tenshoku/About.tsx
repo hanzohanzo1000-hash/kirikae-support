@@ -30,7 +30,7 @@ export default function About() {
       <div className="mx-auto max-w-3xl">
         <div className="mb-8">
           <SectionImage
-            src="/tenshoku/service.svg"
+            src="/tenshoku/service.png"
             alt="キャリア支援サービスのイメージ"
           />
         </div>

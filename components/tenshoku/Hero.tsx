@@ -7,7 +7,7 @@ export default function Hero() {
       <div className="mx-auto max-w-3xl">
         <div className="mb-8">
           <SectionImage
-            src="/tenshoku/hero.svg"
+            src="/tenshoku/hero.png"
             alt="20代向けキャリア相談のイメージ"
             priority
           />

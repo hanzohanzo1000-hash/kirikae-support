@@ -117,7 +117,7 @@ export default function BlackCompanyDiagnosis() {
       <div className="mx-auto max-w-3xl">
         <div className="mb-8">
           <SectionImage
-            src="/tenshoku/diagnosis.svg"
+            src="/tenshoku/diagnosis.png"
             alt="ブラック企業診断のイメージ"
           />
         </div>

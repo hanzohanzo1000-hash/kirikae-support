@@ -16,7 +16,7 @@ export default function Problems() {
       <div className="mx-auto max-w-3xl">
         <div className="mb-8">
           <SectionImage
-            src="/tenshoku/support.svg"
+            src="/tenshoku/support.png"
             alt="キャリアのお悩み相談のイメージ"
           />
         </div>

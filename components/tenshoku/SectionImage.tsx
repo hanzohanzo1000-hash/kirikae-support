@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 type SectionImageProps = {
   src: string;
   alt: string;
@@ -13,13 +11,15 @@ export default function SectionImage({
 }: SectionImageProps) {
   return (
     <div className="overflow-hidden rounded-2xl border border-sky-100 bg-sky-50/80 shadow-sm">
-      <Image
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
         src={src}
         alt={alt}
-        width={400}
-        height={240}
-        priority={priority}
-        className="h-auto w-full"
+        width={800}
+        height={480}
+        loading={priority ? "eager" : "lazy"}
+        decoding="async"
+        className="h-auto w-full object-cover"
       />
     </div>
   );
