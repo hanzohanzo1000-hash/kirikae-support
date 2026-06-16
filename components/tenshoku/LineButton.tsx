@@ -8,8 +8,8 @@ type LineButtonProps = {
 };
 
 const sizeClasses = {
-  sm: "px-4 py-2 text-sm",
-  md: "px-6 py-3 text-base",
+  sm: "px-6 py-3.5 text-sm sm:text-base",
+  md: "px-6 py-3.5 text-base",
   lg: "px-8 py-4 text-lg",
 };
 
@@ -20,10 +20,10 @@ export default function LineButton({
   label = "LINE無料相談",
 }: LineButtonProps) {
   const base =
-    "inline-flex items-center justify-center gap-2 rounded-full font-bold transition-colors w-full sm:w-auto";
+    "inline-flex items-center justify-center gap-2.5 rounded-full font-bold transition-all w-full sm:w-auto";
   const variantClasses =
     variant === "primary"
-      ? "bg-[#06C755] text-white hover:bg-[#05b34c] shadow-md shadow-[#06C755]/20"
+      ? "bg-line-green text-white shadow-pop hover:bg-line-green-hover hover:translate-x-[-1px] hover:translate-y-[-1px] hover:shadow-pop-hover active:translate-x-[2px] active:translate-y-[2px] active:shadow-none"
       : "border-2 border-sky-300 text-sky-500 bg-white hover:bg-sky-50";
 
   return (

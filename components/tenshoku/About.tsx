@@ -26,7 +26,7 @@ const features = [
 
 export default function About() {
   return (
-    <section className="bg-white px-4 py-16 sm:px-6 sm:py-20">
+    <section id="about" className="bg-white px-4 py-16 sm:px-6 sm:py-20">
       <div className="mx-auto max-w-3xl">
         <div className="mb-8">
           <SectionImage

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Header from "@/components/tenshoku/Header";
 import Hero from "@/components/tenshoku/Hero";
 import Problems from "@/components/tenshoku/Problems";
 import BlackCompanyDiagnosis from "@/components/tenshoku/BlackCompanyDiagnosis";
@@ -16,7 +17,8 @@ export const metadata: Metadata = {
 
 export default function TenshokuPage() {
   return (
-    <div className="bg-sky-50/30 text-slate-800">
+    <div className="bg-brand-bg text-slate-800">
+      <Header />
       <Hero />
       <Problems />
       <BlackCompanyDiagnosis />
@@ -26,7 +28,7 @@ export default function TenshokuPage() {
       <FAQ />
       <CTA />
       <footer className="border-t border-sky-100 bg-white px-4 py-6 text-center text-xs leading-relaxed text-slate-500">
-        <p>© {new Date().getFullYear()} キャリア相談</p>
+        <p>© {new Date().getFullYear()} 転職サポート キリカエ</p>
         <p className="mt-1">
           ※当サービスは転職エージェントではありません。20代向けのキャリア支援サービスです。
         </p>

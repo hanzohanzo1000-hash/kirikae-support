@@ -23,7 +23,7 @@ const steps = [
 
 export default function Flow() {
   return (
-    <section className="bg-sky-50/60 px-4 py-16 sm:px-6 sm:py-20">
+    <section id="flow" className="bg-sky-50/60 px-4 py-16 sm:px-6 sm:py-20">
       <div className="mx-auto max-w-3xl">
         <div className="mb-8">
           <SectionImage

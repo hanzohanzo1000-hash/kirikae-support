@@ -1,26 +1,20 @@
 import LineButton from "./LineButton";
-import SectionImage from "./SectionImage";
+import BrandLogo from "./BrandLogo";
 
 export default function Hero() {
   return (
-    <section className="bg-gradient-to-b from-sky-50 to-white px-4 py-14 sm:px-6 sm:py-20 lg:py-24">
+    <section id="top" className="bg-brand-bg px-4 pb-12 pt-8 sm:px-6 sm:pb-16 sm:pt-10">
       <div className="mx-auto max-w-3xl">
-        <div className="mb-8">
-          <SectionImage
-            src="/tenshoku/hero.png"
-            alt="20代向けキャリア相談のイメージ"
-            priority
-          />
-        </div>
         <div className="text-center">
-          <p className="mb-4 inline-block rounded-full bg-sky-100 px-4 py-1.5 text-sm font-semibold text-sky-700">
-            20代向けキャリア支援
-          </p>
-          <h1 className="text-3xl font-bold leading-tight tracking-tight text-slate-800 sm:text-4xl lg:text-5xl">
+          <div className="mb-6 flex justify-center">
+            <BrandLogo size="lg" />
+          </div>
+          <h1 className="text-[1.75rem] font-bold leading-tight tracking-tight text-slate-800 sm:text-4xl lg:text-[2.75rem] lg:leading-tight">
             自分に合った仕事、
+            <br />
             <span className="text-sky-500">一緒に見つけませんか？</span>
           </h1>
-          <p className="mt-6 text-base leading-relaxed text-slate-600 sm:text-lg">
+          <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-slate-600 sm:mt-6 sm:text-lg">
             向いている仕事がわからない、給与を上げたい、転職が初めてで不安…。
             そんな20代の方のキャリア選択を、無料でサポートします。
           </p>
